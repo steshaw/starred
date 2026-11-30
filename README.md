@@ -3206,7 +3206,7 @@
 - [system-f/papa](https://github.com/system-f/papa) - Reasonable Haskell default import
 - [dexteryy/spellbook-of-modern-webdev](https://github.com/dexteryy/spellbook-of-modern-webdev) - A Big Picture, Thesaurus, and Taxonomy of Modern JavaScript Web Development
 - [xgrommx/awesome-functional-programming](https://github.com/xgrommx/awesome-functional-programming) - Yet another resource for collecting articles, videos etc. regarding functional programming
-- [aimacode/aima-data](https://github.com/aimacode/aima-data) - Data files to accompany the algorithms from Norvig And Russell's "Artificial Intelligence - A Modern Approach"
+- [aimacode/aima-data](https://github.com/aimacode/aima-data) - Datasets for the algorithms of Russell and Norvig's "Artificial Intelligence: A Modern Approach"
 - [takenobu-hs/lazy_evaluation](https://github.com/takenobu-hs/lazy_evaluation) - haskell lazy evaluation illustrated
 - [takenobu-hs/ghc-development-flow](https://github.com/takenobu-hs/ghc-development-flow) - GHC development flow
 - [takenobu-hs/commandline-haskell](https://github.com/takenobu-hs/commandline-haskell) - command-line Haskell with 'ghc -e'
