@@ -5548,7 +5548,6 @@
 - [elm-lang/elm-make](https://github.com/elm-lang/elm-make) - A build tool for Elm projects
 - [elm-lang/elm-package](https://github.com/elm-lang/elm-package) - Command line tool to share Elm libraries
 - [howardabrams/dot-files](https://github.com/howardabrams/dot-files) - My Emacs initialization code and standard scripts I use for client and servers alike.
-- [simpleenergy/amqp-pathwatcher](https://github.com/simpleenergy/amqp-pathwatcher) - Dump close_write inotify events onto an AMQP queue.
 - [kiberpipa/nix-rehash](https://github.com/kiberpipa/nix-rehash) - Nix development utils that will blow up your mind
 - [nominolo/lambdachine](https://github.com/nominolo/lambdachine) - VM and tracing JIT for Haskell (work in progress)
 - [webcrank/webcrank-clientsession.scala](https://github.com/webcrank/webcrank-clientsession.scala) - Primitive building blocks for implementing a cookie based session store.
