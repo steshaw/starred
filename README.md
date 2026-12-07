@@ -2026,7 +2026,6 @@
 - [elm-lang/elm-make](https://github.com/elm-lang/elm-make) - A build tool for Elm projects
 - [elm-lang/elm-package](https://github.com/elm-lang/elm-package) - Command line tool to share Elm libraries
 - [mthom/shentong](https://github.com/mthom/shentong) - A Haskell implementation of the Shen programming language.
-- [simpleenergy/amqp-pathwatcher](https://github.com/simpleenergy/amqp-pathwatcher) - Dump close_write inotify events onto an AMQP queue.
 - [nominolo/lambdachine](https://github.com/nominolo/lambdachine) - VM and tracing JIT for Haskell (work in progress)
 - [agrafix/Spock](https://github.com/agrafix/Spock) - Another Haskell web framework for rapid development
 - [michaelt/tagless](https://github.com/michaelt/tagless) - oleg modules
