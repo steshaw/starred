@@ -107,6 +107,7 @@
 - [Smalltalk](#smalltalk)
 - [Standard ML](#standard-ml)
 - [Starlark](#starlark)
+- [Svelte](#svelte)
 - [Swift](#swift)
 - [Tcl](#tcl)
 - [TeX](#tex)
@@ -1475,7 +1476,6 @@
 - [abailly/xxi-century-typed](https://github.com/abailly/xxi-century-typed) - Support code for talk 'XXIst century shall be typed or not be'
 - [fumieval/winery](https://github.com/fumieval/winery) - Preservative serialisation format
 - [Quid2/flat](https://github.com/Quid2/flat) - Principled and efficient binary serialization
-- [serokell/ghc.dev](https://github.com/serokell/ghc.dev) - The https://ghc.dev Website Generator
 - [ekmett/guanxi](https://github.com/ekmett/guanxi) - Relational programming in Haskell. Mostly developed on twitch.
 - [isovector/type-sets](https://github.com/isovector/type-sets) - type level sets
 - [andorp/mini-grin](https://github.com/andorp/mini-grin) - ICFP tutorial
@@ -2328,7 +2328,6 @@
 - [JetBrains/arend-lib](https://github.com/JetBrains/arend-lib) - 
 - [enso-org/enso](https://github.com/enso-org/enso) - Enso Analytics is a self-service data prep and analysis platform designed for data teams.
 - [validator/validator](https://github.com/validator/validator) - The Nu Html Checker (vnu)
-- [JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) - IntelliJ IDEA & IntelliJ Platform
 - [Mojang/DataFixerUpper](https://github.com/Mojang/DataFixerUpper) - A set of utilities designed for incremental building, merging and optimization of data transformations.
 - [eclipse-openj9/openj9](https://github.com/eclipse-openj9/openj9) - Eclipse OpenJ9: A Java Virtual Machine for OpenJDK that's optimized for small footprint, fast start-up, and high throughput.   Builds on Eclipse OMR (https://github.com/eclipse/omr) and combines with 
 - [poetix/protonpack](https://github.com/poetix/protonpack) - Stream utilities for Java 8
@@ -2777,6 +2776,7 @@
 - [mozilla-lockwise/lockwise-android](https://github.com/mozilla-lockwise/lockwise-android) - Firefox's Lockwise app for Android
 - [JetBrains/kotlin-native](https://github.com/JetBrains/kotlin-native) - Kotlin/Native infrastructure
 - [JetBrains/kotlin](https://github.com/JetBrains/kotlin) - The Kotlin Programming Language.
+- [JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) - IntelliJ IDEA & IntelliJ Platform
 - [arrow-kt/arrow](https://github.com/arrow-kt/arrow) - The perfect companion for your Kotlin journey - Inspired by functional, data-oriented and concurrent programming
 - [MarioAriasC/funKTionale](https://github.com/MarioAriasC/funKTionale) - Functional constructs for Kotlin
 - [swr1bm86/intellij-rainbow](https://github.com/swr1bm86/intellij-rainbow) - Rainbow highlighting identifiers and delimiters for IntelliJ IDEA-based IDEs
@@ -3123,7 +3123,7 @@
 - [stoeffel/awesome-fp-js](https://github.com/stoeffel/awesome-fp-js) - :sunglasses: A curated list of awesome functional programming stuff in js
 - [jakeday/linux-surface](https://github.com/jakeday/linux-surface) - Linux Kernel for Surface Devices
 - [googleapis/nodejs-speech](https://github.com/googleapis/nodejs-speech) - This repository is deprecated. All of its content and history has been moved to googleapis/google-cloud-node.
-- [cncf/curriculum](https://github.com/cncf/curriculum) - 📚Open Source Curriculum for CNCF Certification Courses
+- [cncf/curriculum](https://github.com/cncf/curriculum) - 📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers
 - [stakater/til](https://github.com/stakater/til) - :memo: Today I Learned
 - [qmonnet/awesome-ebpf](https://github.com/qmonnet/awesome-ebpf) - A curated list of awesome projects related to eBPF.
 - [nix-community/awesome-nix](https://github.com/nix-community/awesome-nix) - 😎 A curated list of the best resources in the Nix community [maintainer=@cyntheticfox]
@@ -4372,6 +4372,10 @@
 - [tweag/rules_haskell](https://github.com/tweag/rules_haskell) - Haskell rules for Bazel.
 - [bazelbuild/rules_k8s](https://github.com/bazelbuild/rules_k8s) - This repository contains rules for interacting with Kubernetes configurations / clusters.
 
+## Svelte 
+
+- [serokell/ghc.dev](https://github.com/serokell/ghc.dev) - The https://ghc.dev Website Generator
+
 ## Swift 
 
 - [openai/tart](https://github.com/openai/tart) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
@@ -4537,7 +4541,7 @@
 - [aws-amplify/amplify-js](https://github.com/aws-amplify/amplify-js) - A declarative JavaScript library for application development using cloud services.
 - [palantir/blueprint](https://github.com/palantir/blueprint) - A React-based UI toolkit for the web
 - [ayu-theme/ayu-colors](https://github.com/ayu-theme/ayu-colors) - The ayu color scheme as a color palette
-- [necolas/react-native-web](https://github.com/necolas/react-native-web) - Cross-platform React UI packages
+- [react/react-native-web](https://github.com/react/react-native-web) - Cross-platform React UI packages
 - [pop-os/shell](https://github.com/pop-os/shell) - Pop!_OS Shell
 - [desktop/desktop](https://github.com/desktop/desktop) - Focus on what matters instead of fighting with Git.
 - [google/gts](https://github.com/google/gts) - ☂️ TypeScript style guide, formatter, and linter.
@@ -4629,6 +4633,7 @@
 
 ## Typst 
 
+- [ndg6/staunton](https://github.com/ndg6/staunton) - A Typst package for publishing chess games
 - [cottand/resume](https://github.com/cottand/resume) - My resume, in latex
 - [scalawithcats/scala-with-cats](https://github.com/scalawithcats/scala-with-cats) - Source code for Scala with Cats
 
