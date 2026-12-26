@@ -942,7 +942,7 @@
 - [RichardKnop/machinery](https://github.com/RichardKnop/machinery) - Machinery is an asynchronous task queue/job queue based on distributed message passing.
 - [avelino/awesome-go](https://github.com/avelino/awesome-go) - A curated list of awesome Go frameworks, libraries and software
 - [jwplayer/buildpipe-buildkite-plugin](https://github.com/jwplayer/buildpipe-buildkite-plugin) - :shipit: Dynamically generate Buildkite pipelines based on project changes
-- [google/go-github](https://github.com/google/go-github) - Go library for accessing the GitHub v3 API
+- [google/go-github](https://github.com/google/go-github) - ARCHIVED: Go library for accessing the GitHub v3 API
 - [Mic92/nix-build-uncached](https://github.com/Mic92/nix-build-uncached) - A CI friendly wrapper around nix-build.
 - [mvdan/sh](https://github.com/mvdan/sh) - A shell parser, formatter, and interpreter with bash and zsh support; includes shfmt
 - [rhu1/fgg](https://github.com/rhu1/fgg) - Mini prototype of FG/FGG/FGR in Go.
@@ -2623,7 +2623,7 @@
 - [lebesnec/island.js](https://github.com/lebesnec/island.js) - Island map generator in JavaScript
 - [zedapp/zed](https://github.com/zedapp/zed) - Rethinking code editing.
 - [twbs/bootstrap](https://github.com/twbs/bootstrap) - The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
-- [marionettejs/marionette](https://github.com/marionettejs/marionette) - A JavaScript library for structured interfaces, with explicit ownership and lifecycle. Built for agent-led development. Canonical Marionette repository; v4 history is preserved on the v4 branch.
+- [marionettejs/marionette](https://github.com/marionettejs/marionette) - The frontend framework for coding agents. Canonical Marionette repository; v4 history is preserved on the v4 branch.
 - [remy/min.js](https://github.com/remy/min.js) - Super minimal selector and event library
 - [remy/jsconsole](https://github.com/remy/jsconsole) - Web based console - for presentations and workshops
 - [foundation/yeti](https://github.com/foundation/yeti) - A CSS-first, native, zero-build layout and styling framework for web designers.
@@ -2913,6 +2913,7 @@
 - [jmpunkt/nixos-conf](https://github.com/jmpunkt/nixos-conf) - 
 - [NixOS/nixpkgs-channels](https://github.com/NixOS/nixpkgs-channels) - DEPRECATED! Use NixOS/nixpkgs repository instead.
 - [Gabriella439/simple-twitter](https://github.com/Gabriella439/simple-twitter) - A bare-bones Twitter clone implemented in a single file
+- [malob/nix-config](https://github.com/malob/nix-config) - My Nix system configs!
 - [xtruder/kubenix](https://github.com/xtruder/kubenix) - Replaced by https://github.com/hall/kubenix
 - [cleverca22/not-os](https://github.com/cleverca22/not-os) - An operating system generator, based on NixOS, that, given a config, outputs a small (47 MB), read-only squashfs for a runit-based operating system, with support for iPXE and signed boot.
 - [ican-group/stackage.nix](https://github.com/ican-group/stackage.nix) - Automatically generated Nix expressions of Stackage snapshots
@@ -3502,7 +3503,6 @@
 - [googlefonts/noto-emoji](https://github.com/googlefonts/noto-emoji) - Noto Emoji fonts
 - [newren/git-filter-repo](https://github.com/newren/git-filter-repo) - Quickly rewrite git repository history (filter-branch replacement)
 - [bear/python-twitter](https://github.com/bear/python-twitter) - A Python wrapper around the Twitter API.
-- [malob/nix-config](https://github.com/malob/nix-config) - My Nix system configs!
 - [bjpop/language-python](https://github.com/bjpop/language-python) - A parser for Python 2.x and 3.x written in Haskell
 - [madjar/nox](https://github.com/madjar/nox) - Tools to make nix nicer to use
 - [lucas-flowers/gnu2bsd](https://github.com/lucas-flowers/gnu2bsd) - Convert GNU LS_COLORS to BSD LSCOLORS for use with BSD ls
