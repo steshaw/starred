@@ -1176,12 +1176,14 @@
 ## data-analysis 
 
 - [apache/superset](https://github.com/apache/superset) - Apache Superset is a Data Visualization and Data Exploration Platform
+- [DataHaskell/dataframe](https://github.com/DataHaskell/dataframe) - Fast, type-safe DataFrame library for Haskell. Eager and lazy/streaming tabular data analysis over an Apache Arrow columnar layout with CSV, Parquet, JSON, SQL, plotting, and machine learning.
 - [nstack/nstack](https://github.com/nstack/nstack) - Type-safe, composable microservices for data analytics
 
 ## data-engineering 
 
 - [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
 - [apache/superset](https://github.com/apache/superset) - Apache Superset is a Data Visualization and Data Exploration Platform
+- [DataHaskell/dataframe](https://github.com/DataHaskell/dataframe) - Fast, type-safe DataFrame library for Haskell. Eager and lazy/streaming tabular data analysis over an Apache Arrow columnar layout with CSV, Parquet, JSON, SQL, plotting, and machine learning.
 - [Eventual-Inc/Daft](https://github.com/Eventual-Inc/Daft) - High-performance data engine for AI and multimodal workloads. Process images, audio, video, and structured data at any scale
 - [xorq-labs/xorq](https://github.com/xorq-labs/xorq) - Git for data pipelines. Run any version and build on it.
 - [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) - Workflow Engine for Kubernetes
@@ -1190,6 +1192,7 @@
 
 - [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
 - [apache/superset](https://github.com/apache/superset) - Apache Superset is a Data Visualization and Data Exploration Platform
+- [DataHaskell/dataframe](https://github.com/DataHaskell/dataframe) - Fast, type-safe DataFrame library for Haskell. Eager and lazy/streaming tabular data analysis over an Apache Arrow columnar layout with CSV, Parquet, JSON, SQL, plotting, and machine learning.
 - [grailbio/reflow](https://github.com/grailbio/reflow) - A language and runtime for distributed, incremental data processing in the cloud
 - [CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers) - aka "Bayesian Methods for Hackers": An introduction to Bayesian methods + probabilistic programming with a computation/understanding-first, mathematics-second point of view. All in pure Python ;)
 - [keras-team/keras](https://github.com/keras-team/keras) - Deep Learning for humans
@@ -3673,7 +3676,6 @@
 - [openjdk/valhalla-docs](https://github.com/openjdk/valhalla-docs) - https://openjdk.org/projects/valhalla
 - [agent-kilo/juno](https://github.com/agent-kilo/juno) - 
 - [rossberg/boulder-dash](https://github.com/rossberg/boulder-dash) - A Boulder Dash clone in OCaml
-- [DataHaskell/dataframe](https://github.com/DataHaskell/dataframe) - A fast, safe, and intuitive DataFrame library.
 - [stomp-js/stompjs](https://github.com/stomp-js/stompjs) - Javascript and Typescript Stomp client for Web browsers and node.js apps
 - [getkyo/kyo](https://github.com/getkyo/kyo) - Toolkit for Scala Development
 - [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil) - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
