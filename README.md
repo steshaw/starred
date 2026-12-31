@@ -3017,7 +3017,7 @@
 - [nrnrnr/qc--](https://github.com/nrnrnr/qc--) - Quick C-- compiler (no longer maintained)
 - [jozefg/nbe-for-mltt](https://github.com/jozefg/nbe-for-mltt) - Normalization by Evaluation for Martin-Löf Type Theory
 - [ocaml/odoc](https://github.com/ocaml/odoc) - Documentation compiler for OCaml
-- [ocaml/dune](https://github.com/ocaml/dune) - A composable build system for OCaml.
+- [ocaml/dune](https://github.com/ocaml/dune) - Fast, portable, and composable build system for OCaml.
 - [ocaml/merlin](https://github.com/ocaml/merlin) - Context sensitive completion for OCaml in Vim and Emacs
 - [janestreet/incremental](https://github.com/janestreet/incremental) - A library for incremental computations
 - [yallop/fomega](https://github.com/yallop/fomega) - System Fω interpreter for use in Advanced Functional Programming course
