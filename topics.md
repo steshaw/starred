@@ -4576,7 +4576,7 @@
 - [twitter/rsc](https://github.com/twitter/rsc) - Experimental Scala compiler focused on compilation speed
 - [ocaml/tuareg](https://github.com/ocaml/tuareg) - Emacs OCaml mode
 - [ocaml/odoc](https://github.com/ocaml/odoc) - Documentation compiler for OCaml
-- [ocaml/dune](https://github.com/ocaml/dune) - A composable build system for OCaml.
+- [ocaml/dune](https://github.com/ocaml/dune) - Fast, portable, and composable build system for OCaml.
 - [OCamlPro/opam-bundle](https://github.com/OCamlPro/opam-bundle) - A tool that creates stand-alone source bundles from opam packages
 - [aspiwack/treemachine](https://github.com/aspiwack/treemachine) - 
 - [tweag/linear-types](https://github.com/tweag/linear-types) - Drafts, notes and resources for adding linear typing to GHC.
